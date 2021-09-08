@@ -5,8 +5,8 @@ Every day we will have a group scrum meeting (no more than a minute) where peopl
 Clone into "https://github.com/071921-LTI/Project3-Docs.git". Add your team meeting notes to scrum-unofficial with the file name format of "featurename-date.txt".
 
 # Template
-Team:
-Members:
-What we did yesterday:
-Plan for today:
-Blockers:
+* Team:
+* Members:
+* What we did yesterday:
+* Plan for today:
+* Blockers:
