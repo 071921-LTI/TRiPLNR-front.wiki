@@ -1,6 +1,6 @@
 # auth0User
 defines an Auth0 user mode felids: 
-`<br>` email
+>  email
 * email_verified
 * name
 * nickname
