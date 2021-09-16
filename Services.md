@@ -67,8 +67,8 @@ get request gets user by Auth0 generated sub key, mainly for authentication
 post request sends new User object with user submitted data and auto generated Auth0 sub
 
 # weather-service
-## getCurrentWeather
+## getCurrentWeather()
 get request to weather API using current address
 
-## getDestinationWeather
+## getDestinationWeather()
 get request to weather API using saved destination of a created trip
