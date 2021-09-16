@@ -1,5 +1,9 @@
 # auth0User
-defines an Auth0 user mode felids: email, email_verified, name, nickname, picture and sub for authentication purposes 
+defines an Auth0 user mode felids: 
+email, 
+email_verified, 
+name, nickname, 
+picture and sub for authentication purposes 
 
 # friend-request
 friend request model fields: requestId number, from- contains user object that sent request, to- contains user object for requested user
