@@ -2,7 +2,7 @@
 contains applications custom banner
 
 # nav-bar
-contains nav-bar css and related link references
+contains nav-bar CSSand related link references
 
 # dashboard
 data in our initial dashboard viewed upon login, or from selecting My Trips on the navbar. displays past current and future planned trips. ability to click on individual trips, brings user to trip-dashboard, to update information and further customize trip experience
@@ -33,7 +33,7 @@ basic user information, creates new User object with user inputted information
 
 # trip-dashboard
 ## Trip Manager View
-Change and update current trip information. Can change and update all information entered in create trip. Cannot change listed Trip manager. Change Trip name, origin and destination point. Can to add new or remover existing passengers. add or change existing Spotify playlist. assign passengers roles(Navigator, Music, Snacks) and add additional stops to trip. View weather at start point and end point. google map API displays integerated map showing start point, stops and end point as well as step by step directions from start to finish
+Change and update current trip information. Can change and update all information entered in create trip. Cannot change listed Trip manager. Change Trip name, origin and destination point. Can to add new or remover existing passengers. add or change existing Spotify playlist. assign passengers roles(Navigator, Music, Snacks) and add additional stops to trip. View weather at start point and end point. google map API displays integrated map showing start point, stops and end point as well as step by step directions from start to finish
 
 ## Trip Passenger View
 passengers can view the trip information set by the trip manager as well as view the integrated google map, directions and weather 
