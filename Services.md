@@ -54,16 +54,16 @@ get request to get current user information
 ## getUser()
 get request to get specific user data by userId
 
-##getFriends()
+## getFriends()
 get request, returns list of friends by current user
 
-##getProfiles()
+## getProfiles()
 get request, returns list of user profiles
 
-##getUsrBySub()
+## getUsrBySub()
 get request gets user by Auth0 generated sub key, mainly for authentication 
 
-##createUser()
+## createUser()
 post request sends new User object with user submitted data and auto generated Auth0 sub
 
 # weather-service
