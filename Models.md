@@ -9,57 +9,59 @@ defines an Auth0 user mode felids:
 
 # friend-request
 friend request model fields: 
-* requestId number 
-* from- contains user object that sent request 
-* to- contains user object for requested user
+* requestId: number 
+* from: User
+* to: USer
 
 # passenger-request
 model fields:
-* requestId from- contains user object that sent request 
-* to- contains user object for requested user 
-* trip - contains trip object 
+* requestId: number 
+* from: User
+* to-: User
+* trip: Trip
 
 # trip
 model fields:
-* tripId 
-* destination 
-* origin 
-* tripName 
-* manager 
-* stops-list of stops 
-* passengers-list of users 
-* startTime 
-* endTime 
-* spotify - contains URL of a spotify playlist * snacks- assigned to role 
-* navigator- assigned to role * music- User assigned to role 
+* tripId: number
+* destination: string
+* origin: string
+* tripName: string
+* manager: User
+* stops: any
+* passengers: any 
+* startTime: string
+* endTime: null
+* spotify: string 
+* snacks: User
+* navigator: User
+* music: User
 
 # user
 model fields: 
-* userId 
-* sub - for authentication 
-* firstName 
-* lastName 
-* address 
-* trips - list of tirip objects user is in 
-* friends - list of Users who are friends
-
+* userId: number
+* sub: string
+* firstName: string
+* lastName: string
+* address: string
+* trips: any
+* friends: any
 # weather
 model fields: 
-* datetime 
-* temp  
-* feelslike 
-* humidity 
-* precip  
-* precipprob
-* snow 
-* snowdepth 
-* windgust 
-* sindspeed 
-* cloudcover 
-* visibility 
-*  uvindex 
-* severerisk 
-* sunrise
-* sunset 
-* conditions 
-* icon
+* datetime: string
+* temp: Float32Array
+* feelslike: Float32Array
+* humidity: Float32Array
+* precip: Float32Array
+* precipprob: Float32Array
+* snow: number
+* snowdepth: number
+* windgust: Float32Array
+* windspeed: Float32Array
+* cloudcover: Float32Array
+* visibility: Float32Array
+* uvindex: number 
+* severerisk: number
+* sunrise: string
+* sunset: string
+* conditions: string
+* icon: string
