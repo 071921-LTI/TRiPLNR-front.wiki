@@ -2,7 +2,7 @@
 ## isAuthenticated()
 Checks authentication returns boolean 
 
-## getUser
+## getUser()
 returns user
 
 # friend-request-service
@@ -22,14 +22,14 @@ put request denys request
 ## getRequests()
 gets request using Authorization header returns array of passenger requests
 
-## accept
+## accept()
 put request updating trip with new passenger data
 
-## deny
+## deny()
 put request denying passenger request 
 
 # trip-service
-## getCoords
+## getCoords()
 get request to google maps api to get coordinates of address
 
 ## create()
