@@ -2,7 +2,7 @@
 contains applications custom banner
 
 # nav-bar
-contains nav-bar CSSand related link references
+contains nav-bar CSS and related link references
 
 # dashboard
 data in our initial dashboard viewed upon login, or from selecting My Trips on the navbar. displays past current and future planned trips. ability to click on individual trips, brings user to trip-dashboard, to update information and further customize trip experience
