@@ -11,7 +11,7 @@ defines an Auth0 user mode felids:
 friend request model fields: 
 * requestId: number 
 * from: User
-* to: USer
+* to: User
 
 # passenger-request
 model fields:
