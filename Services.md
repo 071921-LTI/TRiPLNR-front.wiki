@@ -5,6 +5,19 @@ Checks authentication returns boolean
 ## getUser()
 returns user
 
+# common-service
+## sendFriend()
+sends the signal that the friends list should be updated
+
+## getFriend()
+recieves the signal that the friends list should be updated
+
+## sendTrip()
+sends the signal that the trips list should be updated
+
+## getTrip()
+recieves the signal that the trips list should be updated
+
 # friend-request-service
 ## newRequest()
 creates post request passing through Friend request and token
