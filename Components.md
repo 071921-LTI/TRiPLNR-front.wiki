@@ -8,7 +8,7 @@ contains nav-bar CSSand related link references
 data in our initial dashboard viewed upon login, or from selecting My Trips on the navbar. displays past current and future planned trips. ability to click on individual trips, brings user to trip-dashboard, to update information and further customize trip experience
 
 # create-trip
-Angular form to take user input: Trip name, trip destination, stat time and end time, optional spotify playlist, passengers from friends list and additional optional stops along route
+Angular form to take user input: Trip name, trip destination, stat time and end time, optional Spotify playlist, passengers from friends list and additional optional stops along route
 
 # friends-sidebar
 implements the hoverable friends sidebar located in top right corner of screen below navbar
@@ -40,4 +40,4 @@ passengers can view the trip information set by the trip manager as well as view
 
 # user-preferences
 view and update personal user information:
-First Name, Last Name, saved home address and profile picture
+First Name, Last Name, Bio, saved home address and profile picture
