@@ -33,7 +33,7 @@ put request denys request
 
 # home-guard-service
 ## canActivate()
-*someone fill this in*
+keeps logged in users from navigating to the homepage
 
 # passenger-request-service
 ## getRequests()
@@ -47,7 +47,7 @@ put request denying passenger request
 
 # route-guard-service
 ## canActivate()
-Uses auth0 as route guard for application
+Keeps users who are not logged in from navigating to pages other then home
 
 # trip-service
 ## getCoords()
