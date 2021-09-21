@@ -31,6 +31,10 @@ put request to update friends list to contain new friend information
 ## deny()
 put request denys request 
 
+# home-guard-service
+## canActivate()
+*someone fill this in*
+
 # passenger-request-service
 ## getRequests()
 gets request using Authorization header returns array of passenger requests
@@ -40,6 +44,10 @@ put request updating trip with new passenger data
 
 ## deny()
 put request denying passenger request 
+
+# route-guard-service
+## canActivate()
+Uses auth0 as route guard for application
 
 # trip-service
 ## getCoords()
